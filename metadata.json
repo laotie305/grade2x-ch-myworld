@@ -1,0 +1,6 @@
+{
+  "name": "我的世界语文图鉴与挑战",
+  "description": "一个以《我的世界》像素风格为主题的现代图鉴风科普海报与趣味答题挑战程序，覆盖人教版小学二年级下册语文核心知识点（如春光、雷雨、传统节日、太空生活等），并配有全屏答题烟花效果、答题音效与AI智能助手。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
